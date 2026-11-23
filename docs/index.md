@@ -16,14 +16,15 @@ Currently living at Iran and open to remote collaboration.
 
 ## Stack
 
-| Area          | Technologies                                    |
-| ------------- | ----------------------------------------------- |
-| **Languages** | Python, Go, TypeScript, Bash                    |
-| **Backend**   | FastAPI, Gin, Express.js, REST, WebSockets      |
-| **Frontend**  | React, Next.js, Material UI                     |
-| **Data**      | PostgreSQL, TimescaleDB, MongoDB, Redis, Celery |
-| **Infra**     | Docker, Nginx, GitLab CI, Linux, Proxmox        |
-| **AI**        | Ollama, FastMCP, custom agents, local models    |
+| Area          | Technologies                                              |
+| ------------- | --------------------------------------------------------- |
+| **Languages** | Python, Go, TypeScript, Bash                              |
+| **Backend**   | FastAPI, Gin, Express.js, REST, WebSockets, gRPC          |
+| **ORMs**      | SQLAlchemy, GORM                                          |
+| **Frontend**  | React, Next.js, Material UI                               |
+| **Database**  | PostgreSQL, TimescaleDB, MongoDB, InfluxDB, Redis, Celery |
+| **Infra**     | Docker, Nginx, GitLab CI, Linux, Proxmox                  |
+| **LLMs**      | Ollama, FastMCP, Custom agents, Local models, Modelfile   |
 
 ## Where to look
 

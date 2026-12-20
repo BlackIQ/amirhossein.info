@@ -1,9 +1,11 @@
-# Amirhossein Mohammadi
+# Amirhossein Mohammadi 🍉
+
+> Happy Yalda!
 
 Software Engineer · Backend & Platform Infrastructure
 
 I build backend systems, developer tools, and infrastructure.  
-Most of my public work is open source.
+Most of my works are open source.
 
 Currently living at Iran and open to remote collaboration.
 

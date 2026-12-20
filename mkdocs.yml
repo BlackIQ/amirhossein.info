@@ -1,6 +1,6 @@
 INHERIT: ./mkdocs.env.yml
 
-site_name: Amirhossein Mohammadi
+site_name: Amirhossein Mohammadi 🍉
 site_description: Personal website, notes, projects, and writings by Amirhossein Mohammadi.
 site_author: Amirhossein Mohammadi
 site_url: https://amirhossein.info
@@ -8,7 +8,8 @@ site_url: https://amirhossein.info
 repo_name: BlackIQ/amirhossein.info
 repo_url: https://github.com/BlackIQ/amirhossein.info
 
-copyright: Copyright &copy; 2026 Amirhossein Mohammadi
+copyright: Copyright &copy; 2026 Amirhossein Mohammadi 🍉
+
 
 theme:
   name: material
@@ -21,21 +22,22 @@ theme:
         name: Switch to light mode
     - media: '(prefers-color-scheme: light)'
       scheme: default
-      primary: black
-      accent: blue
+      primary: red
+      accent: deep orange
       toggle:
         icon: material/lightbulb
         name: Switch to dark mode
     - media: '(prefers-color-scheme: dark)'
       scheme: slate
-      primary: black
-      accent: blue
+      primary: red
+      accent: amber
       toggle:
         icon: material/lightbulb-outline
         name: Switch to system preference
   font:
     text: Vazirmatn
     code: JetBrains Mono
+
   features:
     - content.code.annotate
     - content.code.copy
@@ -99,17 +101,13 @@ nav:
   - Blog:
     - blog/index.md
 
+extra_css:
+  - assets/stylesheets/yalda.css
+
 extra:
   analytics:
     provider: google
     property: G-2YJP7776K6
-  # consent:
-  #   title: Cookie consent
-  #   description: >- 
-  #     We use cookies to recognize your repeated visits and preferences, as well
-  #     as to measure the effectiveness of our documentation and whether users
-  #     find what they're searching for. With your consent, you're helping us to
-  #     make our documentation better.
   tags:
     Compatibility: compat
   social:

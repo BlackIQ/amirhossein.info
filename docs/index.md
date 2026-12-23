@@ -1,8 +1,4 @@
-# Amirhossein Mohammadi 🍉
-
-> **Yalda Night** — The longest night of the year, celebrated with Hafez, pomegranates, and the promise of brighter days. 🌙
->
-> May the longest night remind us that no darkness lasts forever, and that brighter days are always worth waiting for. ❤️
+# Amirhossein Mohammadi
 
 Software Engineer · Backend & Infrastructure
 
